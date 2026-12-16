@@ -1,5 +1,5 @@
 
---Inserer 6 livreurs dans la table couriers
+--INSERE 6 LIVREURS DANS LA TABLE COURIER
 INSERT INTO couriers(name,phone,vehicle_type,description)
 VALUES
     ('Ali','0601020304','car',''),
@@ -10,37 +10,46 @@ VALUES
     ('Omar','0690835417','motorcycle','');
 
 
-
---Insere 30 livraisons dans la table deliveries
+--INSERER 30 LIVRAISONS DANS LA TABLE DELIVERIES
 INSERT INTO deliveries(order_reference, description, amount, status, delivery_date, courier_id)
 VALUES
-    ('ORD-001', 'livraison des vetements', 35.00, 'delivered', '2026-12-21', 1),
-    ('ORD-002', 'Livraison de chaussures', 40.00, 'pending', '2026-12-10', 3),
-    ('ORD-003', 'Livraison de materiel informatique', 94.00, 'delivered', '2026-12-13', 6),
+    ('ORD-001', 'livraison des vetements', 35.00, 'delivered', '2026-05-21', 1),
+    ('ORD-002', 'Livraison de chaussures', 40.00, 'pending', '2026-12-28', 3),
+    ('ORD-003', 'Livraison de materiel informatique', 94.00, 'delivered', '2026-10-13', 6),
     ('ORD-004', 'Livraison de livres', 20.00, 'pending', '2026-12-27', 4),
     ('ORD-005', 'Livraison de documents', 22.00, 'pending', '2026-12-11', 2),
-    ('ORD-006', 'Livraison de colis electronique', 63.00, 'delivered', '2026-12-28', 5),
+    ('ORD-006', 'Livraison de colis electronique', 63.00, 'delivered', '2026-01-28', 5),
     ('ORD-007', 'livraison des vetements', 28.00, 'pending', '2026-12-28', 6),
     ('ORD-008', 'livraison de materiel informatique', 37.00, 'pending', '2026-12-17', 3),
-    ('ORD-009', 'livraison des vetements', 43.00, 'delivered', '2026-12-21', 5),
+    ('ORD-009', 'livraison des vetements', 43.00, 'delivered', '2026-04-21', 5),
     ('ORD-010', 'livraison de chaussures', 23.00, 'pending', '2026-12-11', 2),
-    ('ORD-011', 'livraison des vetements', 27.00, 'delivered', '2026-12-29', 1),
+    ('ORD-011', 'livraison des vetements', 27.00, 'delivered', '2026-08-29', 1),
     ('ORD-012', 'livraison des vetements', 33.00, 'pending', '2026-12-23', 4),
-    ('ORD-013', 'livraison des vetements', 25.00, 'delivered', '2026-12-16', 3),
+    ('ORD-013', 'livraison des vetements', 25.00, 'delivered', '2026-09-16', 3),
     ('ORD-014', 'livraison de chaussures', 35.00, 'pending', '2026-12-10', 6),
-    ('ORD-015', 'livraison des vetements', 27.00, 'delivered', '2026-12-20', 2),
+    ('ORD-015', 'livraison des vetements', 27.00, 'delivered', '2026-07-20', 2),
     ('ORD-016', 'livraison de materiel informatique', 29.00, 'pending', '2026-12-21', 5),
-    ('ORD-017', 'livraison des vetements', 33.00, 'delivered', '2026-12-25', 1),
-    ('ORD-018', 'livraison des vetements', 31.00, 'pending', '2026-12-11', 2),
-    ('ORD-019', 'livraison de chaussures', 21.00, 'delivered', '2026-12-26', 3),
+    ('ORD-017', 'livraison des vetements', 33.00, 'delivered', '2026-10-25', 1),
+    ('ORD-018', 'livraison des vetements', 31.00, 'pending', '2026-04-11', 2),
+    ('ORD-019', 'livraison de chaussures', 21.00, 'delivered', '2026-02-26', 3),
     ('ORD-020', 'livraison des vetements', 25.00, 'pending', '2026-12-18', 4),
-    ('ORD-021', 'livraison des vetements', 35.00, 'delivered', '2026-12-16', 5),
-    ('ORD-022', 'livraison de materiel informatique', 34.00, 'delivered', '2026-12-22', 6),
+    ('ORD-021', 'livraison des vetements', 35.00, 'delivered', '2026-11-16', 5),
+    ('ORD-022', 'livraison de materiel informatique', 34.00, 'delivered', '2026-09-22', 6),
     ('ORD-023', 'livraison des vetements', 23.00, 'pending', '2026-12-23', 5),
-    ('ORD-024', 'livraison de chaussures', 34.00, 'delivered', '2026-12-21', 4),
-    ('ORD-025', 'livraison des vetements', 24.00, 'pending', '2026-12-23', 3),
-    ('ORD-026', 'livraison des vetements', 26.00, 'delivered', '2026-12-11', 2),
-    ('ORD-027', 'livraison de chaussures', 19.00, 'pending', '2026-12-21', 1),
-    ('ORD-028', 'livraison', 32.00, 'delivered', '2026-12-11', 6),
+    ('ORD-024', 'livraison de chaussures', 34.00, 'delivered', '2026-11-21', 4),
+    ('ORD-025', 'livraison des vetements', 24.00, 'pending', '2026-03-23', 3),
+    ('ORD-026', 'livraison des vetements', 26.00, 'delivered', '2026-01-11', 2),
+    ('ORD-027', 'livraison de chaussures', 19.00, 'pending', '2026-07-21', 1),
+    ('ORD-028', 'livraison', 32.00, 'delivered','2026-12-11', 6),
     ('ORD-029', 'livraison de livres', 28.00, 'pending', '2026-12-27', 3),
-    ('ORD-030', 'livraison', 35.00, 'delivered', '2026-12-15', 5);
+    ('ORD-030', 'livraison', 35.00, 'delivered', '2026-06-15', 5);
+
+
+--MODIFIER UNE LIVRAISON
+UPDATE deliveries
+SET amount=60
+WHERE id=25;
+
+--SUPPRIMER UNE LIVRAISON 
+DELETE FROM deliveries
+WHERE id = 18;
